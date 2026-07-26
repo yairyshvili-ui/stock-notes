@@ -1,1 +1,2 @@
 stock
+print('hello')
